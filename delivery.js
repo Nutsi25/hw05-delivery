@@ -16,4 +16,4 @@ if (isFree) {
 }
 const total = orderTotal + fee;
 // result
-console.log(`შეკვეთა: ${orderTotal} ₾ | მიტანა: ${fee} ₾ | სულ: ${total} ₾`);
+console.log(`შეკვეთა: ${orderTotal} ₾ | მიტანა: ${fee} ₾ | მანძილი: ${distanceKm} | სულ: ${total} ₾`);
