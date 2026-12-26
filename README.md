@@ -15,3 +15,9 @@
                            ^
 
 SyntaxError: Unexpected token '{'
+
+
+## შეცდომა, რომელიც გავასწორე
+
+SyntaxError: Unexpected token '{'. 
+else if-ის პირობაში დამხურავი ფრჩხილი გამომრჩა და დავამატე ), რის შემდეგაც პროგრამა გაეშვა.
